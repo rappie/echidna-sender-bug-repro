@@ -9,10 +9,10 @@ contract SenderBalance {
         senderBalanceAtDeploy = SENDER.balance;
     }
 
-    event Log(uint256 senderBalanceAtDeploy, uint256 msgValue);
+    event Log(uint256 senderBalanceAtDeploy, uint256 senderBalanceNow, address sender, uint256 msgValue);
 
     function checkSenderBalance() public payable {
-        emit Log(senderBalanceAtDeploy, msg.value);
+        emit Log(senderBalanceAtDeploy, msg.sender.balance, msg.sender, msg.value);
         assert(msg.value == 0);
     }
 }
