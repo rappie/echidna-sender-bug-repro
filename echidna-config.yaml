@@ -1,0 +1,6 @@
+testMode: assertion
+prefix: echidna_
+balanceAddr: 0
+deployer: "0xfffff"
+sender: ["0x10000"]
+shrinkLimit: 100
